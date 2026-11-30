@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1000" height="600" fill="#1e252d"/>
+  <text x="500" y="70" text-anchor="middle" fill="#fff" font-size="40" font-weight="bold">Fixed Tuition Cohort Audit</text>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fff"/></marker></defs>
+  <g font-size="22" font-weight="bold" fill="#fff" text-anchor="middle">
+    <rect x="40" y="130" width="260" height="130" rx="18" fill="#3a6ea5"/><text x="170" y="188">Banner</text><text x="170" y="218">7 Oracle tables</text>
+    <rect x="370" y="130" width="260" height="130" rx="18" fill="#3a6ea5"/><text x="500" y="188">Term history</text><text x="500" y="218">merge_asof</text>
+    <rect x="700" y="130" width="260" height="130" rx="18" fill="#3a6ea5"/><text x="830" y="188">Active-term</text><text x="830" y="218">counts</text>
+    <rect x="700" y="340" width="260" height="130" rx="18" fill="#c0763a"/><text x="830" y="398">Rules engine</text><text x="830" y="428">FTEX · FTIN · FTCE</text>
+    <rect x="370" y="340" width="260" height="130" rx="18" fill="#c0763a"/><text x="500" y="398">Expected</text><text x="500" y="428">cohort codes</text>
+    <rect x="40" y="340" width="260" height="130" rx="18" fill="#c0763a"/><text x="170" y="398">Reconcile vs</text><text x="170" y="428">Banner cohorts</text>
+  </g>
+  <g stroke="#fff" stroke-width="4" marker-end="url(#a)">
+    <line x1="305" y1="195" x2="362" y2="195"/><line x1="635" y1="195" x2="692" y2="195"/>
+    <line x1="830" y1="265" x2="830" y2="332"/><line x1="695" y1="405" x2="638" y2="405"/><line x1="365" y1="405" x2="308" y2="405"/>
+  </g>
+  <text x="500" y="545" text-anchor="middle" fill="#d8dee6" font-size="24">→ delete · add · inactivate CSVs for bulk loading</text>
+</svg>
